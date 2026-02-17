@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="./src/main.js" type="module"></script>
+    <title>CRUD</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="mb-3">TODO LIST</h1>
+      <div class="row mb-3">
+        <div class="col-auto">
+          <input type="text" id="todoText" class="form-control" placeholder="new todo" />
+        </div>
+        <div class="col-auto">
+          <button id="addTodo" class="btn btn-primary">Add</button>
+        </div>
+      </div>
+
+      <div id="todos">
+
+      </div>
+      <div id="pagination" class="mt-3">
+  <button id="prevPage" class="btn btn-secondary">Назад</button>
+  <span id="currentPage">1</span>
+  <button id="nextPage" class="btn btn-secondary">Вперед</button>
+  <button id="firstPage" class="btn btn-secondary">≪ В начало</button>
+  <button id="lastPage" class="btn btn-secondary">В самый конец ≫</button>
+</div>
+    </div>
+  </body>
+</html>
